@@ -1,0 +1,9 @@
+# Lu par Etiq_Colis et son installeur. Une ligne par renseignement, nouveautes separees par |
+version=1.11.0
+installeur=https://github.com/Nicolas2i/etiq_colis/releases/download/v1.11.0/Installer_Etiq_Colis.exe
+sha256=1673a6d0fab658e88dcf4a59925dbd93435832d16530e2bb65952db496724cb6
+nouveautes_fr=Mise à jour depuis l'application, avec un bouton dans le menu | Manuel de VEVOR téléchargé depuis l'Aide | Pilote téléchargé par l'installeur, ou pris sur une clé USB
+nouveautes_en=Update from the app, with a button in the menu | VEVOR's manual downloaded from Help | Driver downloaded by setup, or taken from a USB stick
+pilote=https://document.vevor.online/software/20221128/VEVOR-Windows-Driver-Latest-v1.0.4.exe
+manuel=https://mdm-goods.vevor.net/mdm-goods-service-prod/ThermallabelPrinterY428-Y428BT_1795331302013.pdf
+manuel_anglais=https://document.vevor.online/document/20221128/Vevor%20Y428-Y428BT%20User%20Guide.pdf
