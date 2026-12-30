@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<!-- Etiq_Colis, © 2026 Nicolas2i, GPL v3. Modèle bilingue : [[français||anglais]]. faire_notice.ps1 en tire les deux PDF. -->
+<html lang="[[fr||en]]"><head><meta charset="utf-8"><title>[[Notice illustrée Etiq_Colis||Etiq_Colis illustrated guide]]</title><style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font:10.5pt/1.42 "Segoe UI",sans-serif;color:#1d2126;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{width:210mm;height:297mm;padding:0 16mm;position:relative;overflow:hidden;break-after:page}
+section:last-of-type{break-after:auto}
+header{margin:0 -16mm;background:#1d2126;color:#fff;height:15mm;padding:0 16mm;display:flex;align-items:center;gap:3mm;font-size:10pt}
+header img{height:9mm;border-radius:2mm}header b{font-size:12pt}header span{margin-left:auto;color:#c9ced4}
+h1{font-size:21pt;line-height:1.15;margin:7mm 0 1.5mm}h1 i{font-style:normal;color:#c8480b;margin-right:2mm}
+h2{font-size:13pt;line-height:1.2;margin:5mm 0 2mm;color:#a83a06}
+p{margin:0 0 3mm}.intro{color:#4a525b}
+.ecran{position:relative;margin:0 auto 4mm;border:.3mm solid #b9c0c8;border-radius:2mm}
+.ecran img{display:block;width:100%;border-radius:1.8mm}
+.ecran b{position:absolute;transform:translate(-50%,-50%)}
+.ecran b,.n{width:6.4mm;height:6.4mm;border-radius:50%;background:#ffd21f;color:#1d2126;border:.5mm solid #1d2126;font:700 9pt/5.2mm "Segoe UI";text-align:center;flex:none}
+.l{display:grid;grid-auto-flow:column;grid-template-columns:1fr 1fr;gap:2.4mm 7mm}
+.l.un{grid-auto-flow:row;grid-template-columns:1fr}
+.l>div{display:flex;gap:2.5mm}
+.deux{display:flex;gap:7mm;align-items:flex-start}.deux>*{flex:1}.deux>.fixe{flex:none}.deux .ecran{margin:0}
+.note{margin-top:5mm;border-radius:2mm;padding:3mm 4mm;background:#fdeee5;border:.3mm solid #f0b999}.note b:first-child{color:#a83a06}
+table{border-collapse:collapse;width:100%}td,th{border:.3mm solid #cfd4da;padding:1.7mm 3mm;text-align:left;vertical-align:middle}th{background:#eef1f4}
+.v{display:inline-block;width:4mm;height:4mm;border-radius:50%;vertical-align:-.7mm;margin-right:1.5mm}
+.cartes{display:flex;gap:5mm}.cartes div{flex:1;text-align:center;font-size:9.5pt}.cartes img{width:42mm;border:.3mm solid #cfd4da;border-radius:2mm;display:block;margin:0 auto 1.5mm}
+footer{position:absolute;left:16mm;right:16mm;bottom:8mm;border-top:.3mm solid #cfd4da;padding-top:2mm;display:flex;justify-content:space-between;font-size:8.5pt;color:#5a636d}
+.couv{text-align:center;padding-top:30mm}.couv .logo{width:42mm;border-radius:8mm}.couv h1{font-size:47pt;margin:9mm 0 4mm}.couv .t{font-size:19pt;color:#c8480b}.couv .k{font-size:12pt;margin-top:2mm}.couv .p{width:141mm;margin-top:13mm}
+.couv .b{position:absolute;left:0;right:0;bottom:0;border-top:2.4mm solid #c8480b;padding:6mm 16mm 8mm;display:flex;justify-content:space-between}
+.toc a{display:flex;gap:4mm;align-items:baseline;color:inherit;text-decoration:none;font-size:13pt;padding:3mm 0;border-bottom:.3mm solid #dde1e6}.toc b{color:#c8480b;width:7mm}.toc span{margin-left:auto}
+</style><script src="positions.js"></script></head><body>
+
+<section class="couv nu"><img class="logo" src="logo.png"><h1>Etiq_Colis</h1><div class="t">[[Notice illustrée||Illustrated guide]]</div><div class="k">[[compatible||compatible with]] VEVOR Y428BT</div><img class="p" src="imprimante.png"><div class="b"><span>© 2026 Nicolas2i, [[licence GPL v3||GPL v3 license]]</span><span>Version 1.11.0, [[décembre||December]] 2026</span></div></section>
+
+<section><h1>[[Sommaire||Contents]]</h1><p class="intro">[[Clique sur un chapitre pour y aller.||Click a chapter to go to it.]]</p><div class="toc" id="toc"></div>
+<div class="note"><b>[[Pour commencer vite||Quick start]]</b><br>[[Une adresse : chapitre 3. Un colis : chapitre 4. Rien ne sort : chapitre 8.||An address: chapter 3. A parcel: chapter 4. Nothing comes out: chapter 8.]]</div></section>
+
+<section data-c="1"><h1>[[Installer et connecter||Install and connect]]</h1><p class="intro">[[Il faut Windows 10 ou 11 en 64 bits. À faire une seule fois.||You need 64-bit Windows 10 or 11. To be done only once.]]</p>
+<p>[[Il suffit d'un fichier : <b>Installer_Etiq_Colis.exe</b>. Il contient l'application et t'aide à installer le pilote de VEVOR. Si un téléphone est connecté à l'imprimante, déconnecte-le d'abord.||You only need one file: <b>Installer_Etiq_Colis.exe</b>. It contains the app and helps you install the VEVOR driver. If a phone is connected to the printer, disconnect it first.]]</p>
+<h2>[[Le pilote et l'application||The driver and the app]]</h2>
+<div class="deux"><div class="ecran fixe" data-i="installeur1" style="width:68mm"><b data-k="[[Télécharger et installer||Download and install]]" data-p="bd">3</b></div>
+<div class="l un">
+<div><span class="n">1</span><span>[[Branche l'imprimante avec le <b>câble USB</b> et allume-la.||Connect the printer with the <b>USB cable</b> and turn it on.]]</span></div>
+<div><span class="n">2</span><span>[[Double-clique sur <b>Installer_Etiq_Colis.exe</b>.||Double-click <b>Installer_Etiq_Colis.exe</b>.]]</span></div>
+<div><span class="n">3</span><span>[[Clique sur <b>Télécharger et installer</b> et suis la fenêtre de VEVOR. Tu as déjà le pilote, par exemple sur une clé USB ? <b>Choisir un fichier</b>.||Click <b>Download and install</b> and follow the VEVOR window. You already have the driver, for example on a USB stick? <b>Choose a file</b>.]]</span></div>
+<div><span class="n">4</span><span>[[Choisis <b>Sans câble, en Bluetooth</b> et clique sur <b>Installer</b>.||Choose <b>Without a cable, over Bluetooth</b> and click <b>Install</b>.]]</span></div></div></div>
+<h2>[[Le Bluetooth||Bluetooth]]</h2>
+<div class="deux"><div class="ecran fixe" data-i="installeur3" style="width:68mm"><b data-k="[[Réglages Bluetooth||Bluetooth settings]]" data-p="g">7</b></div>
+<div class="l un">
+<div><span class="n">5</span><span>[[<b>Débranche le câble USB</b>. L'installeur passe à la suite.||<b>Unplug the USB cable</b>. The installer moves on.]]</span></div>
+<div><span class="n">6</span><span>[[<b>Éteins l'imprimante, puis rallume-la</b>, et clique sur <b>Je l'ai redémarrée</b>.||<b>Turn the printer off, then on again</b>, and click <b>I restarted it</b>.]]</span></div>
+<div><span class="n">7</span><span>[[Clique sur <b>Réglages Bluetooth</b>, ajoute un appareil et choisis <b>Y428BT</b>. L'installeur la repère et la règle seul.||Click <b>Bluetooth settings</b>, add a device and choose <b>Y428BT</b>. The installer detects it and sets it up by itself.]]</span></div></div></div>
+<h2>[[Le test||The test]]</h2>
+<div class="l un">
+<div><span class="n">8</span><span>[[Clique sur <b>Ouvrir et tester</b>.||Click <b>Open and test</b>.]]</span></div>
+<div><span class="n">9</span><span>[[Choisis la <b>taille</b> du rouleau et clique sur <b>Imprimer</b>.||Choose the roll <b>size</b> and click <b>Print</b>.]]</span></div></div>
+<div class="note"><b>[[Bon à savoir||Good to know]]</b><br>[[L'installeur attend toujours ? Refais l'étape 6, câble débranché : elle est indispensable.||Still waiting? Do step 6 again with the cable unplugged: it is essential.]]<br>[[Pour garder le <b>câble USB</b>, choisis-le à l'étape 4 et laisse-le branché. <b>Retour</b> permet de changer.||To keep the <b>USB cable</b>, choose it in step 4 and leave it connected. <b>Back</b> lets you change.]]</div>
+<div class="note" style="margin-top:3mm"><b>[[Windows affiche un avertissement ?||Windows shows a warning?]]</b><br>[[L'installeur n'est pas signé. Continue seulement si le fichier vient d'une personne de confiance : <b>Informations complémentaires</b>, puis <b>Exécuter quand même</b>.||The installer is not signed. Go on only if the file comes from someone you trust: <b>More info</b>, then <b>Run anyway</b>.]]</div>
+</section>
+
+<section data-c="2"><h1>[[L'écran en un coup d'œil||The screen at a glance]]</h1><p class="intro">[[Voici l'onglet <b>Publipostage</b>. Les numéros renvoient aux explications.||This is the <b>Mailing</b> tab. The numbers refer to the explanations.]]</p>
+<div class="ecran" data-i="adresse" style="width:178mm"><b data-k="#ongletAdresse" data-p="d-">1</b><b data-k="[[Taille||Size]]" data-p="g">2</b><b data-k="[[Effacer l'aperçu||Clear the preview]]" data-p="h">3</b><b data-k="#apercu" data-p="hg">4</b><b data-k="#zone" data-p="g">5</b><b data-k="[[Coller une adresse||Paste an address]]" data-p="g">6</b><b data-k="#enregistrer" data-p="g">7</b><b data-k="#imprimer" data-p="hd">8</b><b data-k="#reimprimer" data-p="d">9</b><b data-k="#carteImprimante" data-p="hg">10</b></div>
+<div class="l" style="grid-template-rows:repeat(5,auto)">
+<div><span class="n">1</span><span>[[<b>Menu</b> : passe d'un onglet à l'autre et ouvre les anciennes étiquettes, Excel, l'apparence et l'aide.||<b>Menu</b>: switches tabs and opens past labels, Excel, appearance and help.]]</span></div>
+<div><span class="n">2</span><span>[[<b>Taille</b> : choisis celle du rouleau. Ajouter et Retirer modifient la liste.||<b>Size</b>: choose the one of your roll. Add and Remove change the list.]]</span></div>
+<div><span class="n">3</span><span>[[<b>Effacer l'aperçu</b> : vide l'onglet et remet la quantité à 1.||<b>Clear the preview</b>: empties the tab and sets the quantity back to 1.]]</span></div>
+<div><span class="n">4</span><span>[[<b>Aperçu</b> : montre l'étiquette telle qu'elle sera imprimée.||<b>Preview</b>: shows the label as it will be printed.]]</span></div>
+<div><span class="n">5</span><span>[[<b>Lignes</b> : une ligne de texte par case, huit au maximum. La croix en retire une.||<b>Lines</b>: one line of text per box, eight at most. The cross removes one.]]</span></div>
+<div><span class="n">6</span><span>[[<b>Remplissage rapide</b> : une adresse copiée, la tienne, ou une étiquette toute prête.||<b>Quick fill</b>: a copied address, your own, or a ready-made label.]]</span></div>
+<div><span class="n">7</span><span>[[<b>Enregistrer dans Excel</b> : décoche pour ne pas noter l'étiquette.||<b>Save to Excel</b>: untick it to leave the label unrecorded.]]</span></div>
+<div><span class="n">8</span><span>[[<b>Imprimer</b> : choisis la quantité, puis clique.||<b>Print</b>: choose the quantity, then click.]]</span></div>
+<div><span class="n">9</span><span>[[<b>Réimprimer la dernière</b> : ressort une seule étiquette, après confirmation.||<b>Reprint the last one</b>: prints a single label again, after confirmation.]]</span></div>
+<div><span class="n">10</span><span>[[<b>Imprimante</b> : le voyant est vert quand elle est prête. En dessous, son port et le bouton pour la retrouver.||<b>Printer</b>: the light is green when it is ready. Below it, its port and the button to find it.]]</span></div>
+</div></section>
+
+<section data-c="3" data-t="[[Publipostage||Mailing]]"><h1>[[Publipostage : imprimer une adresse||Mailing: print an address]]</h1><p class="intro">[[Écris l'adresse à la main ou colle-la depuis eBay ou un mail.||Type the address by hand or paste it from eBay or an e-mail.]]</p>
+<div class="ecran" data-i="adresse" style="width:150mm"><b data-k="#ongletAdresse" data-p="d-">1</b><b data-k="[[Taille||Size]]" data-p="g">2</b><b data-k="#zone" data-p="g">3</b><b data-k="#apercu" data-p="hg">4</b><b data-k="#quantite" data-p="h">5</b><b data-k="#imprimer" data-p="hd">6</b></div>
+<h2>[[À la main||By hand]]</h2>
+<div class="l" style="grid-template-rows:repeat(3,auto)">
+<div><span class="n">1</span><span>[[Clique sur <b>Publipostage</b>.||Click <b>Mailing</b>.]]</span></div>
+<div><span class="n">2</span><span>[[Choisis la <b>taille</b> de l'étiquette.||Choose the label <b>size</b>.]]</span></div>
+<div><span class="n">3</span><span>[[Écris une ligne par case. <b>+ Ligne</b> en ajoute une.||Type one line per box. <b>+ Line</b> adds one.]]</span></div>
+<div><span class="n">4</span><span>[[Regarde l'<b>aperçu</b>. Le texte grossit tout seul.||Look at the <b>preview</b>. The text grows by itself.]]</span></div>
+<div><span class="n">5</span><span>[[Choisis la <b>quantité</b>.||Choose the <b>quantity</b>.]]</span></div>
+<div><span class="n">6</span><span>[[Clique sur <b>Imprimer</b>.||Click <b>Print</b>.]]</span></div></div>
+<h2>[[Depuis eBay ou un mail||From eBay or an e-mail]]</h2>
+<p>[[Sélectionne l'adresse, copie-la avec <b>Ctrl+C</b>, puis clique sur <b>Coller une adresse</b> dans l'application. Elle retire le téléphone, « France » et la région, et met la ville en majuscules. Les autres pays sont gardés.||Select the address, copy it with <b>Ctrl+C</b>, then click <b>Paste an address</b> in the app. For French addresses, it removes the phone number, the word France and the region, and puts the city in capitals. Other countries are kept.]]</p>
+<div class="note"><b>[[Bon à savoir||Good to know]]</b><br>[[La touche Entrée passe à la ligne suivante, elle ne lance jamais l'impression. <b>Tourner le texte</b> écrit dans le sens de la longueur.||The Enter key moves to the next line, it never starts printing. <b>Rotate text</b> writes along the length.]]</div></section>
+
+<section><h1>[[Mon adresse et étiquettes toutes prêtes||My address and ready-made labels]]</h1><p class="intro">[[Deux boutons de l'onglet Publipostage qui évitent de tout retaper.||Two buttons of the Mailing tab that save typing.]]</p>
+<h2>[[Mon adresse||My address]]</h2>
+<div class="deux"><div class="ecran fixe" data-i="monadresse" style="width:84mm"></div><div><p>[[Au premier clic sur <b>Mon adresse</b>, écris ton adresse d'expéditeur, puis clique sur <b>Enregistrer</b>.||On the first click on <b>My address</b>, type your sender address, then click <b>Save</b>.]]</p><p>[[Ensuite, un clic suffit pour la mettre sur l'étiquette. Pour la modifier, clique une deuxième fois.||After that, one click puts it on the label. To change it, click a second time.]]</p></div></div>
+<h2>[[Toutes prêtes||Ready-made]]</h2>
+<p>[[Clique sur <b>Toutes prêtes</b>, puis sur un modèle. Il se met à la taille choisie.||Click <b>Ready-made</b>, then a template. It fits the chosen size.]]</p>
+<div class="ecran" data-i="pretes" style="width:140mm"></div>
+<div class="deux"><div class="ecran fixe" data-i="fragile" style="width:92mm"></div><div><p>[[L'étiquette arrive dans l'aperçu avec son dessin.||The label appears in the preview with its drawing.]]</p><p>[[Son texte reste modifiable : tu peux par exemple ajouter une ligne.||Its text can still be edited: you can add a line, for example.]]</p><p>[[Vérifie, puis clique sur <b>Imprimer</b>.||Check it, then click <b>Print</b>.]]</p></div></div></section>
+
+<section data-c="4" data-t="[[Colis et images||Parcels and images]]"><h1>[[Imprimer un colis en PDF||Print a parcel label in PDF]]</h1><p class="intro">[[L'application repère l'étiquette dans la page du transporteur et la met à la bonne taille sans la déformer.||The app finds the label on the carrier's page and fits it to size without distorting it.]]</p>
+<div class="ecran" data-i="colis" style="width:178mm"><b data-k="#ongletColis" data-p="d-">1</b><b data-k="[[Ouvrir PDF ou image||Open PDF or image]]" data-p="g">2</b><b data-k="[[Taille||Size]]" data-p="g">3</b><b data-xy="439,382">4</b><b data-k="#vueEtiquette" data-p="hg">5</b><b data-k="#infoColis" data-p="d">6</b><b data-k="#imprimerColis" data-p="hd">7</b></div>
+<div class="l" style="grid-template-rows:repeat(4,auto)">
+<div><span class="n">1</span><span>[[Clique sur <b>Colis et images</b>.||Click <b>Parcels and images</b>.]]</span></div>
+<div><span class="n">2</span><span>[[Clique sur <b>Ouvrir PDF ou image</b>, ou glisse le fichier dans la fenêtre.||Click <b>Open PDF or image</b>, or drop the file onto the window.]]</span></div>
+<div><span class="n">3</span><span>[[Choisis la <b>taille</b> du rouleau, en général 100 x 150 mm.||Choose the <b>size</b> of the roll, usually 100 x 150 mm.]]</span></div>
+<div><span class="n">4</span><span>[[Vérifie que le <b>cadre</b> entoure bien l'étiquette.||Check that the <b>frame</b> surrounds the label.]]</span></div>
+<div><span class="n">5</span><span>[[Contrôle l'<b>étiquette finale</b>. Si elle est couchée, clique sur <b>Tourner</b>.||Check the <b>final label</b>. If it lies on its side, click <b>Rotate</b>.]]</span></div>
+<div><span class="n">6</span><span>[[Regarde la <b>taille réelle</b> : sous 80 %, le code-barres risque de ne pas être lu.||Look at the <b>actual size</b>: below 80%, the barcode may not scan.]]</span></div>
+<div><span class="n">7</span><span>[[Clique sur <b>Imprimer</b>.||Click <b>Print</b>.]]</span></div></div>
+<h2>[[Régler le cadre||Adjust the frame]]</h2>
+<p>[[Tire un bord ou un coin pour l'agrandir, l'intérieur pour le déplacer, ou trace-en un autre à côté. <b>Cadrage auto</b> recommence la recherche, <b>Page entière</b> prend tout.||Drag an edge or a corner to resize it, the inside to move it, or draw a new one next to it. <b>Auto crop</b> searches again, <b>Full page</b> takes everything.]]</p>
+<div class="note"><b>[[Avant de déposer le colis||Before dropping off the parcel]]</b><br>[[Scanne le code-barres imprimé avec ton téléphone. Le numéro lu doit être celui du PDF.||Scan the printed barcode with your phone. The number read must be the one on the PDF.]]</div></section>
+
+<section><h1>[[Plusieurs colis à la suite||Several parcels in a row]]</h1><p class="intro">[[Ouvre ou glisse plusieurs fichiers, PDF ou images : ils s'affichent dans une liste.||Open or drop several files, PDFs or images: they appear in a list.]]</p>
+<div class="ecran" data-i="plusieurs" style="width:178mm"><b data-k="#listePdf">1</b><b data-k="#vuePage" data-p="hd">2</b><b data-k="#quantiteColis" data-p="h">3</b><b data-k="#imprimerColis" data-p="hd">4</b><b data-k="[[Retirer ce fichier||Remove this file]]" data-p="d">5</b></div>
+<div class="l un">
+<div><span class="n">1</span><span>[[Clique sur chaque fichier de la <b>liste</b>. Une coche apparaît quand il a été regardé.||Click each file in the <b>list</b>. A tick appears once it has been viewed.]]</span></div>
+<div><span class="n">2</span><span>[[Vérifie son <b>cadre</b> et son étiquette. Chaque fichier garde ses propres réglages.||Check its <b>frame</b> and its label. Each file keeps its own settings.]]</span></div>
+<div><span class="n">3</span><span>[[Choisis sa <b>quantité</b>.||Choose its <b>quantity</b>.]]</span></div>
+<div><span class="n">4</span><span>[[Quand tous sont cochés, le bouton s'active : clique sur <b>Imprimer les 3</b>.||When all are ticked, the button becomes active: click <b>Print all 3</b>.]]</span></div>
+<div><span class="n">5</span><span>[[<b>Retirer ce fichier</b> l'enlève de la liste. <b>Effacer l'aperçu</b> les enlève tous. Les fichiers eux-mêmes ne sont jamais supprimés.||<b>Remove this file</b> takes it off the list. <b>Clear the preview</b> removes them all. The files themselves are never deleted.]]</span></div></div>
+<div class="note"><b>[[Bon à savoir||Good to know]]</b><br>[[Changer la taille demande de tout regarder de nouveau. Si une impression est coupée, seuls les fichiers restants repartent.||Changing the size means viewing them all again. If printing is interrupted, only the remaining files are sent again.]]</div></section>
+
+<section><h1>[[Imprimer une image||Print an image]]</h1><p class="intro">[[Les images PNG et JPG s'ouvrent comme un PDF, dans l'onglet <b>Colis et images</b>.||PNG and JPG images open like a PDF, in the <b>Parcels and images</b> tab.]]</p>
+<div class="ecran" data-i="image" style="width:178mm"><b data-k="[[Ouvrir PDF ou image||Open PDF or image]]" data-p="g">1</b><b data-k="#vuePage" data-p="hg">2</b><b data-k="#nuances" data-p="h">3</b><b data-k="#vueEtiquette" data-p="hg">4</b><b data-k="#imprimerColis" data-p="hd">5</b></div>
+<div class="l un">
+<div><span class="n">1</span><span>[[<b>Ouvre</b> l'image ou glisse-la dans la fenêtre.||<b>Open</b> the image or drop it onto the window.]]</span></div>
+<div><span class="n">2</span><span>[[Elle est prise en entier. Règle le <b>cadre</b> pour n'en garder qu'une partie.||The whole image is used. Adjust the <b>frame</b> to keep only part of it.]]</span></div>
+<div><span class="n">3</span><span>[[L'imprimante ne fait que du noir. <b>Nuances (photo)</b> rend les gris par de petits points : coche pour une photo, décoche pour un code-barres, un texte ou un dessin au trait.||The printer only prints black. <b>Shades (photo)</b> renders greys with small dots: tick it for a photo, untick it for a barcode, text or line drawing.]]</span></div>
+<div><span class="n">4</span><span>[[Regarde l'<b>étiquette</b> : c'est ce qui sera imprimé.||Look at the <b>label</b>: this is what will be printed.]]</span></div>
+<div><span class="n">5</span><span>[[Clique sur <b>Imprimer</b>.||Click <b>Print</b>.]]</span></div></div>
+<div class="note"><b>[[Bon à savoir||Good to know]]</b><br>[[Un fond transparent devient blanc. L'application prévient si l'image est trop petite : ses bords seront moins nets.||A transparent background becomes white. The app warns you if the image is too small: its edges will be less sharp.]]</div></section>
+
+<section data-c="5"><h1>[[Tailles et rouleau||Sizes and roll]]</h1><p class="intro">[[La taille choisie dans l'application doit être celle du rouleau.||The size chosen in the app must be that of the roll.]]</p>
+<h2>[[Ajouter une taille||Add a size]]</h2>
+<div class="deux"><div class="ecran fixe" data-i="taille" style="width:82mm"></div><div><p>[[Clique sur <b>Ajouter</b>, en haut.||Click <b>Add</b>, at the top.]]</p><p>[[La <b>largeur</b> est celle de l'étiquette dans l'imprimante. La <b>hauteur</b> se mesure dans le sens où l'étiquette avance.||The <b>width</b> is that of the label inside the printer. The <b>height</b> is measured in the direction the label moves.]]</p><p>[[<b>Retirer</b> enlève de la liste la taille affichée. Publipostage et Colis gardent chacun leur propre taille.||<b>Remove</b> takes the displayed size off the list. Mailing and Parcels each keep their own size.]]</p></div></div>
+<h2>[[Changer de rouleau||Change the roll]]</h2>
+<div class="deux"><img class="fixe" src="imprimante.png" style="width:62mm"><div class="l un">
+<div><span class="n">1</span><span>[[Mets le rouleau, au moins 3 étiquettes, et règle les guides à leur largeur.||Load the roll, at least 3 labels, and set the guides to their width.]]</span></div>
+<div><span class="n">2</span><span>[[Ferme bien le capot. L'imprimante doit être allumée depuis 5 secondes.||Close the cover properly. The printer must have been on for 5 seconds.]]</span></div>
+<div><span class="n">3</span><span>[[<b>Si la taille a changé</b>, garde le bouton du dessus appuyé environ <b>3 secondes</b>, jusqu'au bip, puis relâche.||<b>If the size has changed</b>, hold the top button for about <b>3 seconds</b>, until it beeps, then release.]]</span></div>
+<div><span class="n">4</span><span>[[L'étiquette avance et recule plusieurs fois : attends la fin.||The label moves back and forth several times: wait until it stops.]]</span></div>
+<div><span class="n">5</span><span>[[Choisis la même taille dans l'application et imprime une seule étiquette.||Choose the same size in the app and print a single label.]]</span></div></div></div>
+<h2>[[Le bouton de l'imprimante||The printer button]]</h2>
+<table><tr><th>[[Appui||Press]]</th><th>[[Effet||Effect]]</th></tr>
+<tr><td>[[Un appui||One press]]</td><td>[[Avance une étiquette vide. Pendant une impression : pause, puis reprise.||Feeds a blank label. While printing: pauses, then resumes.]]</td></tr>
+<tr><td>[[3 secondes, un bip||3 seconds, one beep]]</td><td>[[Apprend la taille des étiquettes||Learns the label size]]</td></tr>
+<tr><td>[[5 secondes, deux bips||5 seconds, two beeps]]</td><td>[[Imprime une page de test||Prints a test page]]</td></tr>
+<tr><td>[[15 secondes, trois bips||15 seconds, three beeps]]</td><td>[[Remet les réglages d'usine : seulement si rien d'autre ne règle la panne||Restores the factory settings: only if nothing else fixes the fault]]</td></tr></table>
+<div class="note"><b>[[Texte décalé ou étiquette vide ?||Shifted text or blank label?]]</b><br>[[Fais réapprendre la taille : étape 3.||Teach the size again: step 3.]]</div></section>
+
+<section data-c="6"><h1>[[Retrouver et supprimer||Find and delete]]</h1><p class="intro">[[Chaque impression est notée dans un fichier Excel, sauf si tu décoches <b>Enregistrer dans Excel</b>. La case se recoche à chaque lancement.||Each print is recorded in an Excel file, unless you untick <b>Save to Excel</b>. The box is ticked again at each start.]]</p>
+<h2>[[Anciennes étiquettes||Past labels]]</h2>
+<div class="ecran" data-i="anciennes" style="width:150mm"><b data-xy="352,48">1</b><b data-xy="640,118">2</b><b data-k="[[Reprendre||Reuse]]" data-p="g">3</b><b data-k="[[Supprimer||Delete]]" data-p="hd">4</b></div>
+<div class="l" style="grid-template-rows:repeat(2,auto)">
+<div><span class="n">1</span><span>[[Tape une partie du nom ou de la ville.||Type part of the name or city.]]</span></div>
+<div><span class="n">2</span><span>[[Choisis la ligne. Avec <b>Ctrl</b>, tu peux en choisir plusieurs.||Select the line. With <b>Ctrl</b>, you can select several.]]</span></div>
+<div><span class="n">3</span><span>[[<b>Reprendre</b> la remet dans l'aperçu, prête à imprimer.||<b>Reuse</b> puts it back in the preview, ready to print.]]</span></div>
+<div><span class="n">4</span><span>[[<b>Supprimer</b> l'enlève du fichier Excel, après confirmation.||<b>Delete</b> removes it from the Excel file, after confirmation.]]</span></div></div>
+<h2>[[Réimprimer la dernière||Reprint the last one]]</h2>
+<p>[[Ce bouton, en bas à gauche, ressort une seule étiquette sans la noter une deuxième fois. Pour un colis, il marche tant que l'application reste ouverte ; ensuite, il faut rouvrir le PDF.||This button, at the bottom left, prints a single label again without recording it twice. For a parcel, it works while the app stays open; after that, open the PDF again.]]</p>
+<h2>[[Le fichier Excel||The Excel file]]</h2>
+<p>[[<b>Fichier Excel</b>, dans le menu, l'ouvre. Ferme-le avant d'imprimer et ne change pas les titres des colonnes. Pour un colis ou une image, seul le nom du fichier est noté : ces lignes se suppriment directement dans Excel.||<b>Excel file</b>, in the menu, opens it. Close it before printing and do not change the column titles. For a parcel or an image, only the file name is recorded: delete these lines directly in Excel.]]</p></section>
+
+<section data-c="7"><h1>[[Apparence et langue||Appearance and language]]</h1><p class="intro">[[Tes choix sont gardés et ne changent jamais l'étiquette imprimée.||Your choices are kept and never change the printed label.]]</p>
+<h2>[[Choisir un skin||Choose a skin]]</h2>
+<p>[[Clique sur <b>Apparence</b>, puis sur l'un des douze skins. L'application change tout de suite.||Click <b>Appearance</b>, then one of the twelve skins. The app changes at once.]]</p>
+<div class="ecran" data-i="apparence" style="width:128mm"></div>
+<div class="deux"><div><div class="ecran" data-i="nuit"></div><p style="text-align:center;margin-top:1.5mm">[[Nuit||Night]]</p></div><div><div class="ecran" data-i="carton"></div><p style="text-align:center;margin-top:1.5mm">[[Carton||Cardboard]]</p></div></div>
+<h2>[[Changer de langue||Change the language]]</h2>
+<p>[[Clique sur <b>English</b>, en bas du menu, pour passer en anglais, et sur <b>Français</b> pour revenir. L'aide, la notice et le manuel changent aussi. Ce que tu as tapé reste en place.||Click <b>Français</b>, at the bottom of the menu, to switch to French, and <b>English</b> to come back. Help, this guide and the manual change too. What you have typed stays in place.]]</p></section>
+
+<section data-c="8" data-t="[[Voyants et pannes||Lights and problems]]"><h1>[[Voyants||Lights]]</h1><p class="intro">[[Il y en a deux : celui de l'application et celui de l'imprimante. Ils ne disent pas la même chose.||There are two: the one in the app and the one on the printer. They do not say the same thing.]]</p>
+<h2>[[Dans l'application, en bas à gauche||In the app, at the bottom left]]</h2>
+<div class="cartes"><div><img data-s="etat_Prete">[[<b>Vert</b> : l'imprimante répond.||<b>Green</b>: the printer responds.]]</div><div><img data-s="etat_Attente">[[<b>Orange</b> : une étiquette attend, ou l'imprimante est hors connexion dans Windows.||<b>Orange</b>: a label is waiting, or the printer is offline in Windows.]]</div><div><img data-s="etat_Injoignable">[[<b>Rouge</b> : éteinte, trop loin, introuvable, ou prise par un téléphone.||<b>Red</b>: off, too far away, not found, or in use by a phone.]]</div></div>
+<p style="margin-top:4mm">[[Il est vérifié chaque minute. Un clic sur le dessin revérifie tout de suite.||It is checked every minute. Click the picture to check again at once.]]</p>
+<p>[[Le port est écrit dessous, avec son logo : <b>Bluetooth</b> ou <b>Câble USB</b>. S'il indique le câble alors que tu l'as débranché, clique sur <b>Retrouver l'imprimante</b>.||The port is shown below, with its logo: <b>Bluetooth</b> or <b>USB cable</b>. If it says cable but you have unplugged it, click <b>Find the printer</b>.]]</p>
+<h2>[[Sur l'imprimante||On the printer]]</h2>
+<table><tr><th style="width:42%">[[Lumière||Light]]</th><th>[[Ce que cela veut dire||What it means]]</th></tr>
+<tr><td><span class="v" style="background:#22a457"></span>[[Vert||Green]]</td><td>[[Prête||Ready]]</td></tr>
+<tr><td><span class="v" style="background:#3282e6"></span>[[Bleu||Blue]]</td><td>[[Connectée sans fil, prête à imprimer||Connected wirelessly, ready to print]]</td></tr>
+<tr><td><span class="v" style="background:#de3232"></span>[[Rouge, clignote vite (chaque seconde)||Red, fast blinking (every second)]]</td><td>[[Le capot est mal fermé||The cover is not closed properly]]</td></tr>
+<tr><td><span class="v" style="background:#de3232"></span>[[Rouge, clignote lentement (toutes les 2 secondes)||Red, slow blinking (every 2 seconds)]]</td><td>[[<b>Plus de papier</b>||<b>Out of paper</b>]]</td></tr>
+<tr><td><span class="v" style="background:#de3232"></span><span class="v" style="background:#22a457"></span>[[Rouge et vert, clignotent||Red and green, blinking]]</td><td>[[Tête trop chaude : attends, l'impression reprend toute seule||Print head too hot: wait, printing resumes by itself]]</td></tr>
+<tr><td>[[Éteinte, avec un signal sonore||Off, with a beeping sound]]</td><td>[[Alimentation trop faible : utilise l'adaptateur 24 V||Power supply too weak: use the 24 V adapter]]</td></tr></table>
+<div class="note"><b>[[À retenir||Remember]]</b><br>[[L'imprimante ne dit pas à l'ordinateur s'il manque du papier. Le voyant de l'application peut donc être vert sans papier : regarde aussi la lumière de l'imprimante.||The printer does not tell the computer when it runs out of paper. The light in the app can therefore be green without paper: look at the light on the printer too.]]</div></section>
+
+<section><h1>[[En cas de panne||If something goes wrong]]</h1><p class="intro">[[Commence par regarder les deux voyants (page précédente).||Start by looking at the two lights (previous page).]]</p>
+<table><tr><th style="width:36%">[[Ce qui se passe||What happens]]</th><th>[[Que faire||What to do]]</th></tr>
+<tr><td>[[Rien ne sort, voyant <b>vert</b>||Nothing comes out, <b>green</b> light]]</td><td>[[Vérifie le papier, le capot et la lumière de l'imprimante.||Check the paper, the cover and the light on the printer.]]</td></tr>
+<tr><td>[[Rien ne sort, voyant <b>orange</b>||Nothing comes out, <b>orange</b> light]]</td><td>[[Clique sur Imprimer : si Windows l'a mise hors connexion, l'application propose de la remettre en ligne.||Click Print: if Windows has set it offline, the app offers to bring it back online.]]</td></tr>
+<tr><td>[[Voyant <b>rouge</b>, « Injoignable »||<b>Red</b> light, "Unreachable"]]</td><td>[[Allume-la, rapproche-la du PC et déconnecte le téléphone.||Turn it on, move it closer to the PC and disconnect the phone.]]</td></tr>
+<tr><td>[[Voyant <b>rouge</b>, « Port absent »||<b>Red</b> light, "Port missing"]]</td><td>[[Active le Bluetooth de Windows, puis clique sur <b>Retrouver l'imprimante</b>.||Turn on Bluetooth in Windows, then click <b>Find the printer</b>.]]</td></tr>
+<tr><td>[[Voyant <b>rouge</b>, « Introuvable »||<b>Red</b> light, "Not found"]]</td><td>[[Clique sur <b>Retrouver l'imprimante</b>, comme ci-dessous.||Click <b>Find the printer</b>, as below.]]</td></tr>
+<tr><td>[[Texte décalé, étiquette vide||Shifted text, blank label]]</td><td>[[Fais réapprendre la taille des étiquettes (chapitre 5).||Teach the label size again (chapter 5).]]</td></tr>
+<tr><td>[[Des étiquettes sortent sans arrêt||Labels keep coming out]]</td><td>[[Appuie une fois sur le bouton de l'imprimante pour la mettre en pause, puis annule l'impression dans Windows.||Press the printer button once to pause, then cancel the print job in Windows.]]</td></tr>
+<tr><td>[[Le code-barres n'est pas lu||The barcode does not scan]]</td><td>[[Resserre le cadre ou prends une étiquette plus grande. Pour une image, décoche <b>Nuances (photo)</b>.||Tighten the frame or use a larger label. For an image, untick <b>Shades (photo)</b>.]]</td></tr>
+<tr><td>[[L'application parle du fichier Excel||The app mentions the Excel file]]</td><td>[[Ferme le fichier dans Excel, puis clique sur Réessayer.||Close the file in Excel, then choose Retry.]]</td></tr></table>
+<h2>[[Retrouver l'imprimante||Find the printer]]</h2>
+<div class="l un">
+<div><span class="n">1</span><span>[[Allume l'imprimante et déconnecte le téléphone.||Turn the printer on and disconnect the phone.]]</span></div>
+<div><span class="n">2</span><span>[[Clique sur <b>Retrouver l'imprimante</b>, sous le dessin.||Click <b>Find the printer</b>, below the picture.]]</span></div>
+<div><span class="n">3</span><span>[[Lis ce qui est proposé et réponds <b>Oui</b> pour réparer. Windows peut demander une autorisation.||Read what is suggested and choose <b>Yes</b> to repair. Windows may ask for permission.]]</span></div></div>
+<p style="margin-top:3mm">[[L'application peut la recréer, la renommer, corriger son port ou la remettre en ligne. Elle ne change rien sans ton accord. S'il faut refaire la connexion Bluetooth, débranche d'abord le câble USB et redémarre l'imprimante.||The app can create it again, rename it, correct its port or bring it back online. It changes nothing without your consent. If the Bluetooth connection has to be redone, first unplug the USB cable and restart the printer.]]</p>
+<div class="note"><b>[[En dépannage||As a fallback]]</b><br>[[Branche l'imprimante avec le câble USB. Le <b>Manuel de l'imprimante</b>, dans l'Aide, donne aussi les consignes de VEVOR. Il se télécharge au premier clic.||Connect the printer with the USB cable. The <b>Printer manual</b>, in Help, also gives VEVOR's instructions. It is downloaded on the first click.]]</div></section>
+
+<section data-c="9"><h1>[[Mise à jour et copies||Updates and copies]]</h1><p class="intro">[[Tes adresses restent sur ton ordinateur, dans le dossier de l'application.||Your addresses stay on your computer, in the app folder.]]</p>
+<div class="deux"><div class="ecran fixe" data-i="apropos" style="width:88mm"><b data-xy="250,117">1</b><b data-k="[[Ouvrir le dossier||Open the folder]]" data-p="bd">2</b><b data-k="[[Nouveautés||What's new]]" data-p="bd">3</b><b data-k="[[Rechercher une mise à jour||Check for updates]]" data-p="bd">4</b></div><div class="l un">
+<div><span>[[Clique sur <b>À propos</b>, dans le menu.||Click <b>About</b>, in the menu.]]</span></div>
+<div><span class="n">1</span><span>[[La <b>version</b> installée.||The installed <b>version</b>.]]</span></div>
+<div><span class="n">2</span><span>[[Le <b>dossier</b> qui contient tes fichiers.||The <b>folder</b> that holds your files.]]</span></div>
+<div><span class="n">3</span><span>[[Ce qui a changé dans chaque version.||What changed in each version.]]</span></div>
+<div><span class="n">4</span><span>[[Cherche une <b>mise à jour</b> tout de suite.||Checks for an <b>update</b> now.]]</span></div></div></div>
+<h2>[[Mettre à jour||Update]]</h2>
+<p>[[Quand une nouvelle version existe, un bouton <b>Mise à jour</b> apparaît dans le menu. Clique dessus, puis sur <b>Installer</b> : l'application se ferme, s'installe et se rouvre. Tes adresses, tes tailles et ton apparence sont gardées. La recherche se fait une fois par jour, sans rien envoyer de tes étiquettes.||When a new version exists, an <b>Update</b> button appears in the menu. Click it, then <b>Install</b>: the app closes, installs and opens again. Your addresses, sizes and appearance are kept. The check runs once a day and sends nothing about your labels.]]</p>
+<h2>[[Récupérer une copie de sauvegarde||Restore a backup copy]]</h2>
+<p>[[À chaque lancement, le fichier Excel est copié dans le dossier <b>sauvegardes</b> s'il a changé. Les dix dernières copies sont gardées.||At each start, the Excel file is copied to the <b>sauvegardes</b> folder if it has changed. The last ten copies are kept.]]</p>
+<div class="l un">
+<div><span class="n">1</span><span>[[Ouvre le dossier, puis ferme l'application.||Open the folder, then close the app.]]</span></div>
+<div><span class="n">2</span><span>[[Renomme <b>etiquettes.xlsx</b> pour le garder de côté.||Rename <b>etiquettes.xlsx</b> to keep it aside.]]</span></div>
+<div><span class="n">3</span><span>[[Copie le fichier voulu depuis <b>sauvegardes</b> et nomme-le <b>etiquettes.xlsx</b>.||Copy the file you want from <b>sauvegardes</b> and name it <b>etiquettes.xlsx</b>.]]</span></div></div>
+<h2>[[Désinstaller||Uninstall]]</h2>
+<p>[[Dans Windows : <b>Paramètres</b>, <b>Applications</b>, puis Etiq_Colis. Tes adresses sont gardées, sauf si tu coches la case pour les supprimer.||In Windows: <b>Settings</b>, <b>Apps</b>, then Etiq_Colis. Your addresses are kept, unless you tick the box to delete them.]]</p>
+<div class="note"><b>[[Protège tes adresses||Protect your addresses]]</b><br>[[Les copies sont sur le même disque. Copie de temps en temps <b>etiquettes.xlsx</b> sur une clé USB.||The copies are on the same disk. From time to time, copy <b>etiquettes.xlsx</b> to a USB stick.]]</div></section>
+
+<section data-c="" data-t="[[Licence et mentions||License and notices]]"><h1>[[Licence et mentions||License and notices]]</h1>
+<h2>[[Licence||License]]</h2>
+<p>© 2026 Nicolas2i. [[Etiq_Colis est un logiciel libre, distribué sous la licence <b>GNU GPL version 3</b>. Tu peux l'utiliser, le partager et le modifier. Si tu distribues une version modifiée, elle doit rester sous la même licence, avec son code source.||Etiq_Colis is free software, distributed under the <b>GNU GPL version 3</b>. You may use, share and modify it. If you distribute a modified version, it must stay under the same license, with its source code.]]</p>
+<p>[[Le texte complet est dans <b>LICENCE.txt</b> et le code source dans le dossier <b>source</b> de l'application installée.||The full text is in <b>LICENCE.txt</b> and the source code in the <b>source</b> folder of the installed app.]]</p>
+<h2>[[Sans garantie||No warranty]]</h2>
+<p>[[Le logiciel est fourni tel quel, sans aucune garantie. Vérifie toujours l'étiquette et son code-barres avant un envoi.||The software is provided as is, without any warranty. Always check the label and its barcode before shipping.]]</p>
+<h2>[[Marques||Trademarks]]</h2>
+<p>[[VEVOR est une marque déposée appartenant à son propriétaire. Application indépendante, ni liée à VEVOR ni approuvée par VEVOR. Le manuel et le pilote de l'imprimante appartiennent à VEVOR et ne sont pas couverts par la licence GPL.||VEVOR is a registered trademark of its owner. Independent app, neither affiliated with nor endorsed by VEVOR. The printer manual and driver belong to VEVOR and are not covered by the GPL.]]</p>
+<p>[[Windows, Excel, eBay et Bluetooth sont des marques de leurs propriétaires respectifs.||Windows, Excel, eBay and Bluetooth are trademarks of their respective owners.]]</p>
+<h2>[[Les images de cette notice||The images in this guide]]</h2>
+<p>[[Les adresses et les colis montrés sont inventés.||The addresses and parcels shown are made up.]]</p></section>
+
+<script>
+var LG='[[fr||en]]', erreurs=[];
+document.querySelectorAll('[data-s]').forEach(function(i){i.src='images/'+LG+'/'+i.dataset.s+'.png'});
+document.querySelectorAll('.ecran').forEach(function(e){
+  var p=POS[LG+'/'+e.dataset.i]; if(!p){erreurs.push(e.dataset.i);return}
+  var img=new Image(); img.src='images/'+LG+'/'+e.dataset.i+'.png'; img.width=p.w; img.height=p.h; img.style.height='auto'; e.prepend(img);
+  var k=e.offsetWidth/p.w, o=13/k;
+  e.querySelectorAll('b').forEach(function(b){
+    var x,y; if(b.dataset.xy){var a=b.dataset.xy.split(',');x=+a[0];y=+a[1]}
+    else{var r=p.c[b.dataset.k]; if(!r){erreurs.push(e.dataset.i+' '+b.dataset.k);return}
+      var m=b.dataset.p; x=r[0]+r[2]/2; y=r[1]+r[3]/2;
+      if(m=='g')x=r[0]-o; if(m=='d')x=r[0]+r[2]+o; if(m=='bd'){x=r[0]+r[2];y=r[1]+r[3]} if(m=='d-')x=r[0]+r[2]; if(m=='h')y=r[1]-o; if(m=='hg'){x=r[0]+o*.9;y=r[1]+o*.9} if(m=='hd'){x=r[0]+r[2]-o*.2;y=r[1]-o*.2}}
+    b.style.left=100*x/p.w+'%'; b.style.top=100*y/p.h+'%';
+  });
+});
+var toc=document.getElementById('toc'), pages=document.querySelectorAll('section'), chapitre='';
+pages.forEach(function(s,i){
+  var h=s.querySelector('h1'), c=s.dataset.c;
+  if(c!==undefined){ s.id='c'+(i+1); chapitre=c; toc.insertAdjacentHTML('beforeend','<a href="#c'+(i+1)+'"><b>'+c+'</b>'+(s.dataset.t||h.innerHTML)+'<span>'+(i+1)+'</span></a>'); }
+  if(s.classList.contains('nu')) return;
+  if(chapitre) h.insertAdjacentHTML('afterbegin','<i>'+chapitre+'</i>');
+  s.insertAdjacentHTML('afterbegin','<header><img src="logo.png"><b>Etiq_Colis</b><span>[[Notice illustrée||Illustrated guide]]</span></header>');
+  s.insertAdjacentHTML('beforeend','<footer><span>Etiq_Colis 1.11.0, [[compatible||compatible with]] VEVOR Y428BT</span><span>'+(i+1)+' / '+pages.length+'</span></footer>');
+  var bas=0; s.querySelectorAll(':scope>*:not(footer)').forEach(function(e){bas=Math.max(bas,e.offsetTop+e.offsetHeight)});
+  if(bas>s.querySelector('footer').offsetTop-4) erreurs.push('page '+(i+1)+' trop pleine : '+(bas-s.querySelector('footer').offsetTop));
+});
+if(erreurs.length) document.body.insertAdjacentHTML('afterbegin','<section class="nu"><h1>ERREURS</h1><pre id="err">'+erreurs.join('\n')+'</pre></section>');
+</script></body></html>
