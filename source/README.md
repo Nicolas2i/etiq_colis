@@ -95,6 +95,7 @@ Le manuel `manuel_vevor.pdf` et le pilote `pilote_vevor.exe` appartiennent à VE
 
 ## Versions
 
+- **1.11.1** (31/12/2026) : version d'essai de la mise à jour, sans autre changement.
 - **1.11.0** (31/12/2026) : mise à jour depuis l'application ; installeur public sans pilote ni manuel (téléchargés chez VEVOR ou choisis sur le PC, signature du pilote contrôlée).
 - **1.10.3** (28/12/2026) : l'installeur attend la fin du pilote, propose le Bluetooth ou le câble USB, repère l'imprimante et la règle tout seul (pour le Bluetooth, câble débranché et imprimante redémarrée : branchée en USB, elle n'annonce pas son port) ; « Retrouver l'imprimante » reconnaît mieux une imprimante qui vient d'être ajoutée et garde un petit journal (`retrouver.log`, sans adresse).
 - **1.10.2** (28/12/2026) : le port de l'imprimante (Bluetooth ou câble USB) est affiché sous son voyant.

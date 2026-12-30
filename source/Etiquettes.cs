@@ -1,6 +1,6 @@
 ﻿// Etiq_Colis, © 2026 Nicolas2i
 // Logiciel libre sous licence GNU GPL version 3, sans aucune garantie : voir LICENCE.txt
-// Etiq_Colis 1.11.0 - saisie, aperçu, impression et historique Excel
+// Etiq_Colis 1.11.1 - saisie, aperçu, impression et historique Excel
 // Compiler avec compiler.cmd (.NET Framework, rien à installer)
 using System;
 using System.Collections.Generic;
@@ -22,7 +22,7 @@ using System.Xml.Linq;
 
 [assembly: AssemblyTitle("Etiq_Colis")]
 [assembly: AssemblyCopyright("© 2026 Nicolas2i, licence GPL v3")]
-[assembly: AssemblyVersion("1.11.0.0")]
+[assembly: AssemblyVersion("1.11.1.0")]
 
 public class Format
 {

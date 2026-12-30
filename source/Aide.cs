@@ -445,6 +445,9 @@ L'application lit seulement un petit fichier sur GitHub, une fois par jour. Elle
 
     // Première ligne = titre, comme les sujets de l'aide
     const string Historique = @"Nouveautés
+**1.11.1**
+Version d'essai de la mise à jour, sans autre changement.
+
 **1.11.0**
 Mise à jour depuis l'application : un bouton apparaît dans le menu quand une nouvelle version existe. Le manuel de VEVOR se télécharge depuis l'Aide, et l'installeur sait télécharger le pilote ou prendre celui d'une clé USB.
 

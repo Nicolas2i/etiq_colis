@@ -297,6 +297,9 @@ public static class Langue
 
     // Même contenu que Fenetre.Historique
     public const string HistoriqueAnglais = @"What's new
+**1.11.1**
+Test version for the update, no other change.
+
 **1.11.0**
 Update from the app: a button appears in the menu when a new version exists. VEVOR's manual is downloaded from Help, and setup can download the driver or take it from a USB stick.
 
